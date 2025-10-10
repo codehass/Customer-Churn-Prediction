@@ -99,7 +99,6 @@ The model's performance is evaluated based on several metrics:
 
 - **Confusion Matrix**
 - **Precision-Recall Curve**
-- **ROC-AUC Score**
 
 The precision-recall curve is plotted for all three models, and the one with the best trade-off between precision and recall is selected as the final model for churn prediction.
 
